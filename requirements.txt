@@ -1,0 +1,9 @@
+fastai
+torch
+torchvision
+pandas
+numpy
+scikit-learn
+annoy
+pillow
+matplotlib
